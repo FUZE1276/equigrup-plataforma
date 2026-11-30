@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EQUIGRUP S.A.S. | Grout Epóxico, Pernos de Anclaje y Nivelación de Precisión</title>
+    <meta name="description"
+        content="Equigrup S.A.S.: grout epóxico, pernos de anclaje, nivelación y alineación de precisión y aire comprimido para la industria en Colombia.">
+    <link rel="icon" href="/static/assets/logo-equigrup.png" type="image/png">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/static/portal.css?v=4.0">
+</head>
+
+<body>
+
+    <!-- NAVEGACIÓN CORPORATIVA -->
+    <header class="site-header" id="siteHeader">
+        <div class="nav-container">
+            <a href="#inicio" class="brand-logo" title="Equigrup S.A.S. - Inicio">
+                <img src="/static/assets/logo-equigrup.png" alt="Logo Equigrup" class="logo-img">
+                <div class="brand-titles">
+                    <span class="brand-name">EQUIGRUP S.A.S.</span>
+                    <span class="brand-tagline">Ingeniería & Soluciones Industriales</span>
+                </div>
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="#inicio" class="nav-link active">Inicio</a>
+                <a href="#servicios" class="nav-link">Servicios</a>
+                <a href="#blog" class="nav-link">Blog & Obras</a>
+                <a href="#proyectos" class="nav-link">Experiencia</a>
+                <a href="#contacto" class="nav-link">Contacto</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#contacto" class="btn-portal-access" title="Contactar con los ingenieros de Equigrup">
+                    <span class="icon">📞</span>
+                    <span class="btn-text">Contactar</span>
+                </a>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Abrir menú" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 1. HERO SLIDER AUTOGESTIONABLE (CONECTADO A /api/blog?solo_banner=true) -->
+    <section class="hero-slider-section" id="inicio">
+        <div class="slider-viewport" id="sliderViewport">
+            <!-- Los slides se inyectan dinámicamente desde /api/blog -->
+            <div class="slide-loading">
+                <div class="spinner"></div>
+                <p>Cargando obras destacadas del Banner Oficial...</p>
+            </div>
+        </div>
+
+        <!-- CONTROLES DEL SLIDER -->
+        <button class="slider-control prev" id="slidePrevBtn" aria-label="Anterior">&#10094;</button>
+        <button class="slider-control next" id="slideNextBtn" aria-label="Siguiente">&#10095;</button>
+
+        <!-- INDICADORES (DOTS) -->
+        <div class="slider-indicators" id="sliderIndicators"></div>
+    </section>
+
+    <!-- 2. SERVICIOS INDUSTRIALES ESPECIALIZADOS -->
+    <section class="services-section" id="servicios">
+        <div class="section-container">
+            <div class="section-badge">SERVICIOS</div>
+            <h2 class="section-title">Soluciones de Ingeniería de Alto Desempeño</h2>
+            <p class="section-subtitle">
+                Especialistas certificados en cimentación de maquinaria pesada, reducción de vibraciones, alineación
+                milimétrica y normatividad internacional API 686.
+            </p>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon-box"><svg viewBox="0 0 24 24" width="26" height="26" fill="none"
+                            stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                            aria-hidden="true">
+                            <path d="M12 3 3 8l9 5 9-5-9-5z" />
+                            <path d="m3 12.5 9 5 9-5" />
+                            <path d="m3 17 9 5 9-5" />
+                        </svg></div>
+                    <h3>Grout Epóxico & Monolitismo</h3>
+                    <p>
+                        Preparación mecánica de sustratos, diseño de encofrados estancos y vertido de resina
+                        <strong>Chockfast Red</strong> con área de contacto efectiva (EBA) superior al 95% para
+                        absorción de esfuerzos dinámicos y choque cíclico.
+                    </p>
+                    <div class="service-tags">
+                        <span>Chockfast Red</span>
+                        <span>API 686</span>
+                        <span>Alta Resistencia</span>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon-box"><svg viewBox="0 0 24 24" width="26" height="26" fill="none"
+                            stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                            aria-hidden="true">
+                            <circle cx="12" cy="12" r="8" />
+                            <circle cx="12" cy="12" r="2.5" />
+                            <path d="M12 2v4M12 18v4M2 12h4M18 12h4" />
+                        </svg></div>
+                    <h3>Nivelación & Alineación Láser</h3>
+                    <p>
+                        Aseguramiento de tolerancias milimétricas (0.05 mm/m) en trenes de bombeo, compresores y
+                        reductores mediante niveles ópticos de precisión, verificación de pie cojo (soft foot) y
+                        aseguramiento de soleplates.
+                    </p>
+                    <div class="service-tags">
+                        <span>Precisión 0.02 mm/m</span>
+                        <span>Soleplates</span>
+                        <span>Tolerancia Cero</span>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon-box"><svg viewBox="0 0 24 24" width="26" height="26" fill="none"
+                            stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                            aria-hidden="true">
+                            <path d="M8 3h8l1.5 3L16 9H8L6.5 6 8 3z" />
+                            <path d="M10 9v11l2 2 2-2V9" />
+                            <path d="M10 13h4M10 17h4" />
+                        </svg></div>
+                    <h3>Pernos de Anclaje de Alta Resistencia</h3>
+                    <p>
+                        Perforación con corona diamantada, sustitución de pernos pos-instalados, anclajes químicos de
+                        curado controlado y torque calibrado bajo lineamientos del <em>European Forum for Reciprocating
+                            Compressors</em>.
+                    </p>
+                    <div class="service-tags">
+                        <span>Anclaje Químico</span>
+                        <span>Torque Controlado</span>
+                        <span>Compresores</span>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon-box"><svg viewBox="0 0 24 24" width="26" height="26" fill="none"
+                            stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                            aria-hidden="true">
+                            <path d="M3 8h10a3 3 0 1 0-3-3" />
+                            <path d="M3 12h15a3 3 0 1 1-3 3" />
+                            <path d="M3 16h7a2.5 2.5 0 1 1-2.5 2.5" />
+                        </svg></div>
+                    <h3>Aire Comprimido & Redes Neumáticas</h3>
+                    <p>
+                        Distribución autorizada, servicio técnico e instalación de sistemas de compresión industrial
+                        <strong>Ingersoll Rand</strong>, secadores frigoríficos, líneas de distribución y tanques de
+                        almacenamiento.
+                    </p>
+                    <div class="service-tags">
+                        <span>Ingersoll Rand</span>
+                        <span>Redes Neumáticas</span>
+                        <span>Mantenimiento</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. SECCIÓN ESPECIALIZADA: BLOG AUTOGESTIONABLE -->
+    <section class="blog-section" id="blog">
+        <div class="section-container">
+            <div class="blog-header-box">
+                <div class="section-badge">BLOG TÉCNICO</div>
+                <h2 class="section-title">Obras Ejecutadas y Artículos Técnicos</h2>
+                <p class="section-subtitle">
+                    Registro fotográfico y memorias de los trabajos que realizamos en campo, explicados paso a paso.
+                </p>
+            </div>
+
+            <!-- BARRA DE HERRAMIENTAS: BÚSQUEDA Y FILTRADO POR CATEGORÍAS -->
+            <div class="blog-toolbar">
+                <div class="blog-search-wrapper">
+                    <div class="blog-search-box">
+                        <span class="search-icon">🔍</span>
+                        <input type="text" id="blogSearchInput"
+                            placeholder="Buscar por técnica, equipo o norma (ej. grout, compresor, API 686)"
+                            aria-label="Buscar publicaciones" oninput="filtrarPublicacionesBlog()">
+                        <button type="button" class="btn-clear-search" id="btnClearSearch"
+                            onclick="limpiarFiltrosBlog()" title="Limpiar búsqueda" style="display: none;">✕</button>
+                    </div>
+                    <div class="blog-counter-badge" id="blogResultsCount">Cargando publicaciones...</div>
+                </div>
+
+                <div class="blog-categories" id="blogCategoryPills">
+                    <button class="cat-pill active" onclick="seleccionarCategoria('todas')">Todas las Obras</button>
+                    <button class="cat-pill" onclick="seleccionarCategoria('Grout Chockfast & Monolitismo')">Grout
+                        Chockfast</button>
+                    <button class="cat-pill" onclick="seleccionarCategoria('Alineación & Nivelación')">Nivelación
+                        Láser</button>
+                    <button class="cat-pill" onclick="seleccionarCategoria('Pernos de Anclaje')">Pernos de
+                        Anclaje</button>
+                    <button class="cat-pill" onclick="seleccionarCategoria('Obras y Proyectos Destacados')">Obras
+                        Destacadas</button>
+                </div>
+            </div>
+
+            <!-- GRID DINÁMICO DE TARJETAS DE BLOG -->
+            <div class="blog-grid" id="blogCardsGrid">
+                <div class="loading-state">
+                    <div class="spinner"></div>
+                    <p>Cargando publicaciones técnicas desde la base de datos de Equigrup...</p>
+                </div>
+            </div>
+
+            <!-- Botón "Ver más": el blog muestra primero las 6 publicaciones más recientes -->
+            <div class="blog-more-box" id="blogMoreBox" style="display: none;">
+                <button type="button" class="btn-load-more" id="btnBlogMore" onclick="mostrarMasPublicaciones()">Ver más
+                    publicaciones</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. RESUMEN DEL CATÁLOGO DE PROYECTOS REGISTRADOS -->
+    <section class="projects-summary-section" id="proyectos">
+        <div class="section-container">
+            <div class="stats-banner">
+                <div class="stat-card">
+                    <span class="stat-number" id="statTotalProyectos">51</span>
+                    <span class="stat-label">Proyectos Documentados</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">Conformidad API 686</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">95%+</span>
+                    <span class="stat-label">Contacto Efectivo de Grout (EBA)</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">0.05</span>
+                    <span class="stat-label">mm/m Tolerancia de Nivelación</span>
+                </div>
+            </div>
+
+            <div class="projects-cta-box">
+                <div class="cta-content">
+                    <h3>¿Requieres asesoría técnica especializada o cotización para tu proyecto?</h3>
+                    <p>Nuestro equipo de especialistas en cimentación dinámica, lechadas epóxicas Chockfast Red y
+                        nivelación láser está listo para evaluar y acompañar tus requerimientos en campo.</p>
+                </div>
+                <a href="#contacto" class="btn-primary-action">
+                    <span>📞</span> Solicitar Asesoría Técnica
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. CONTACTO & SEDE CORPORATIVA -->
+    <section class="contact-section" id="contacto">
+        <div class="section-container">
+            <div class="section-badge">UBICACIÓN & CONTACTO</div>
+            <h2 class="section-title">Contáctanos para tu Próximo Proyecto Industrial</h2>
+            <p class="section-subtitle">Disponibilidad técnica para soporte en plantas petroleras, mineras,
+                petroquímicas y de generación a nivel nacional.</p>
+
+            <div class="contact-grid">
+                <div class="contact-info-card">
+                    <div class="contact-item">
+                        <div class="contact-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none"
+                                stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                                aria-hidden="true">
+                                <path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" />
+                                <circle cx="12" cy="10" r="2.6" />
+                            </svg></div>
+                        <div>
+                            <h4>Sede Principal & Oficinas</h4>
+                            <p>Calle 41 No. 19 – 60, Bucaramanga, Santander, Colombia.</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none"
+                                stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                                aria-hidden="true">
+                                <path d="M3 21V10l6 3.5V10l6 3.5V5h6v16H3z" />
+                                <path d="M8 17h2M13 17h2" />
+                            </svg></div>
+                        <div>
+                            <h4>Taller & Operaciones Mecánicas</h4>
+                            <p>Calle 19 No. 15 – 56, Bucaramanga, Santander.</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none"
+                                stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                                aria-hidden="true">
+                                <path
+                                    d="M5 3h3.5l1.5 4.5-2 1.5a12 12 0 0 0 5 5l1.5-2 4.5 1.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z" />
+                            </svg></div>
+                        <div>
+                            <h4>Gerencia & Ventas Técnicas</h4>
+                            <p><strong>Jorge Moreno</strong><br>
+                                <a href="tel:+573102631052">(+57) 310 263 1052</a> · <a
+                                    href="https://wa.me/573102631052" target="_blank" rel="noopener">WhatsApp</a><br>
+                                <a href="mailto:jorge.moreno@equigrup.com">jorge.moreno@equigrup.com</a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none"
+                                stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                                aria-hidden="true">
+                                <circle cx="12" cy="12" r="3" />
+                                <path
+                                    d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1" />
+                            </svg></div>
+                        <div>
+                            <h4>Proyectos & Operaciones de Campo</h4>
+                            <p><strong>Fredy Sierra</strong><br>
+                                <a href="tel:+573115315768">(+57) 311 531 5768</a> · <a
+                                    href="https://wa.me/573115315768" target="_blank" rel="noopener">WhatsApp</a><br>
+                                <a href="mailto:fredy.sierra@equigrup.com">fredy.sierra@equigrup.com</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-clients-card">
+                    <h4>Confianza de Grandes Empresas</h4>
+                    <p>Equigrup ha desarrollado con éxito proyectos de alta criticidad para empresas líderes del sector
+                        industrial y energético:</p>
+                    <div class="clients-tags">
+                        <span>Ecopetrol S.A.</span>
+                        <span>Reficar Cartagena</span>
+                        <span>Cenit Transporte</span>
+                        <span>ArcelorMittal</span>
+                        <span>SierraCol Energy</span>
+                        <span>Veolia Femsa</span>
+                        <span>Siemens Energy</span>
+                        <span>UT Italco</span>
+                        <span>Confipetrol</span>
+                        <span>Magnex Group</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER INSTITUCIONAL -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <img src="/static/assets/logo-equigrup.png" alt="Equigrup Logo" class="footer-logo">
+                <p><strong>EQUIGRUP S.A.S.</strong> &copy; 2026. Todos los derechos reservados.<br>
+                    Especialistas en Grouting Dinámico, Nivelación Láser, Pernos de Anclaje y Redes Neumáticas.</p>
+            </div>
+            <div class="footer-academic">
+                <p><strong>Plataforma Web Inteligente y Autogestionable</strong><br>
+                    Desarrollado bajo el programa de Tecnología en Desarrollo de Sistemas Informáticos.<br>
+                    <em>Unidades Tecnológicas de Santander (UTS) – Grupo de Investigación GRIIS.</em>
+                </p>
+                <p style="margin-top: 8px;">
+                    <a href="/admin" class="footer-admin-link"
+                        style="color: var(--steel-gray); font-size: 11px; text-decoration: none; opacity: 0.7; transition: opacity 0.2s;"
+                        onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.7'">
+                        🔒 Acceso Exclusivo Administrador
+                    </a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL DE LECTURA TÉCNICA DE ARTÍCULO DE BLOG -->
+    <div class="article-modal-overlay" id="articleModal" style="display: none;">
+        <div class="article-modal-card">
+            <button class="modal-close-btn" onclick="cerrarModalArticulo()" aria-label="Cerrar">&times;</button>
+
+            <div class="modal-media-wrapper" id="modalMediaContainer">
+                <!-- Se inyecta la foto real o video -->
+            </div>
+
+            <div class="modal-body">
+                <div class="modal-meta-row">
+                    <span class="modal-category-badge" id="modalCategoryBadge">Grout Chockfast</span>
+                    <span class="modal-reading-time" id="modalReadingTime">⏱️ 3 min de lectura</span>
+                    <span class="modal-date" id="modalDate">24 de Agosto, 2026</span>
+                    <span class="modal-author" id="modalAuthor">Ing. Fredy Sierra - Equigrup</span>
+                </div>
+
+                <h2 class="modal-article-title" id="modalArticleTitle">Título del Trabajo</h2>
+                <h4 class="modal-article-summary" id="modalArticleSummary">Resumen del trabajo</h4>
+
+                <div class="modal-article-content" id="modalArticleContent">
+                    <!-- Contenido detallado -->
+                </div>
+
+                <div class="modal-actions-footer">
+                    <button class="btn-copy-tech" id="btnCopyTech" onclick="copiarFichaTecnicaModal()">
+                        <span>📋</span> Copiar Ficha Técnica
+                    </button>
+                    <a href="#contacto" class="btn-ask-equi" id="modalBtnAskEqui" onclick="cerrarModalArticulo()">
+                        <span>📞</span> Consultar con Ingeniería
+                    </a>
+                    <button class="btn-secondary" onclick="cerrarModalArticulo()">Cerrar Lectura</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICACIONES -->
+    <div id="portalToast" class="portal-toast"></div>
+
+    <!-- SCRIPTS DE AUTOGESTIÓN Y DINAMISMO -->
+    <script src="/static/portal.js?v=5.0"></script>
+</body>
+
+</html>

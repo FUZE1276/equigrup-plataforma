@@ -1,0 +1,2 @@
+numero,tipo,cliente,objeto,fecha_inicio,fecha_fin,valor,moneda,estado,observaciones
+OC-EJEMPLO,Orden de compra,Cliente,Alcance del servicio,AAAA-MM-DD,AAAA-MM-DD,0,COP,Vigente,Fila de ejemplo: reemplazar o borrar

@@ -1,0 +1,347 @@
+{
+  "descripcion": "Conjunto de referencia para medir la precisión de recuperación del asistente Equi. Cada pregunta indica los documentos del corpus que contienen la respuesta (por código o parte del nombre del archivo). Un ingeniero de Equigrup debe revisar cada ítem y marcar validado=true con su nombre en validado_por antes de reportar resultados.",
+  "version": "1.0",
+  "items": [
+    {
+      "id": "Q01",
+      "pregunta": "¿Cuáles son los pasos para preparar y aplicar el grout epóxico ChockFast Red?",
+      "categoria": "Procedimiento",
+      "documentos_relevantes": [
+        "PAG-EG-002"
+      ],
+      "validado": false,
+      "validado_por": "",
+      "observaciones": ""
+    },
+    {
+      "id": "Q02",
+      "pregunta": "¿Qué tolerancias de nivelación recomienda la API 686 para la instalación de maquinaria?",
+      "categoria": "Norma",
+      "documentos_relevantes": [
+        "API 686"
+      ],
+      "validado": false,
+      "validado_por": "",
+      "observaciones": ""
+    },
+    {
+      "id": "Q03",
+      "pregunta": "¿Qué recomienda la API 686 sobre la preparación de la cimentación antes del grouting?",
+      "categoria": "Norma",
+      "documentos_relevantes": [
+        "API 686"
+      ],
+      "validado": false,
+      "validado_por": "",
+      "observaciones": ""
+    },
+    {
+      "id": "Q04",
+      "pregunta": "¿Cómo se debe alinear un tren de máquinas según la práctica recomendada API 686?",
+      "categoria": "Norma",
+      "documentos_relevantes": [
+        "API 686"
+      ],
+      "validado": false,
+      "validado_por": "",
+      "observaciones": ""
+    },
+    {
+      "id": "Q05",
+      "pregunta": "¿Qué buenas prácticas existen para el diseño e instalación de pernos de anclaje?",
+      "categoria": "Buena práctica",
+      "documentos_relevantes": [
+        "Best Practices Anchor Bolts"
+      ],
+      "validado": false,
+      "validado_por": "",
+      "observaciones": ""
+    },
+    {
+      "id": "Q06",
+      "pregunta": "¿Qué recomienda el European Forum for Reciprocating Compressors sobre la cimentación de compresores reciprocantes?",
+      "categoria": "Buena práctica",
+      "documentos_relevantes": [
+        "European Forum for Reciprocating"
+      ],
+      "validado": false,
+      "validado_por": "",
+      "observaciones": ""
+    },
+    {
+      "id": "Q07",
+      "pregunta": "¿Qué criterios de diseño estructural se aplican a las bases de equipos?",
+      "categoria": "Criterio de diseño",
+      "documentos_relevantes": [
+        "Structural Engineering Design Criteria"
+      ],
+      "validado": false,
+      "validado_por": "",
+      "observaciones": ""
+    },
+    {
+      "id": "Q08",
+      "pregunta": "¿Cuál es el procedimiento de nivelación de las bombas booster de Casabe?",
+      "categoria": "Procedimiento",
+      "documentos_relevantes": [
+        "NIVELACIÓN DE BOMBAS BOOSTER"
+      ],
+      "validado": false,
+      "validado_por": "",
+      "observaciones": ""
+    },
+    {
+      "id": "Q09",
+      "pregunta": "¿Cómo se cambia el grout epóxico del motor U-2410 en la planta Galán?",
+      "categoria": "Procedimiento",
+      "documentos_relevantes": [
+        "PAC-EG-073",
+        "EG24-173C"
+      ],
+      "validado": false,
+      "validado_por": "",
+      "observaciones": ""
+    },
+    {
+      "id": "Q10",
+      "pregunta": "¿Cuál es el procedimiento de demolición de grout y concreto del compresor K1 de SierraCol?",
+      "categoria": "Procedimiento",
+      "documentos_relevantes": [
+        "PAC-EG-074"
+      ],
+      "validado": false,
+      "validado_por": "",
+      "observaciones": ""
+    },
+    {
+      "id": "Q11",
+      "pregunta": "¿Cómo se realiza el cambio de grout epóxico del motor U-7410 en Sebastopol?",
+      "categoria": "Procedimiento",
+      "documentos_relevantes": [
+        "PAC-EG-075",
+        "EG24-185C"
+      ],
+      "validado": false,
+      "validado_por": "",
+      "observaciones": ""
+    },
+    {
+      "id": "Q12",
+      "pregunta": "¿Cuál es el procedimiento de montaje y grout epóxico de la unidad 8469D en Galán II?",
+      "categoria": "Procedimiento",
+      "documentos_relevantes": [
+        "PAC-EG-076",
+        "EG24-194C"
+      ],
+      "validado": false,
+      "validado_por": "",
+      "observaciones": ""
+    },
+    {
+      "id": "Q13",
+      "pregunta": "¿Cómo se instalan los pernos posinstalados con grout en el compresor K12581?",
+      "categoria": "Procedimiento",
+      "documentos_relevantes": [
+        "PAC-EG-077",
+        "EG24-189C",
+        "EG24-195S"
+      ],
+      "validado": false,
+      "validado_por": "",
+      "observaciones": ""
+    },
+    {
+      "id": "Q14",
+      "pregunta": "¿Cómo se repara el soleplate y se cambia el grout de la unidad BL1410?",
+      "categoria": "Procedimiento",
+      "documentos_relevantes": [
+        "PAC-EG-078",
+        "EG25-201C"
+      ],
+      "validado": false,
+      "validado_por": "",
+      "observaciones": ""
+    },
+    {
+      "id": "Q15",
+      "pregunta": "¿Cómo se evalúa el grout epóxico mediante ensayos no destructivos?",
+      "categoria": "Procedimiento",
+      "documentos_relevantes": [
+        "PAC-EG-079"
+      ],
+      "validado": false,
+      "validado_por": "",
+      "observaciones": ""
+    },
+    {
+      "id": "Q16",
+      "pregunta": "¿Cuál es el procedimiento de aplicación de grout epóxico para la caldera B2952?",
+      "categoria": "Procedimiento",
+      "documentos_relevantes": [
+        "PAC-EG-081",
+        "EG26-225S"
+      ],
+      "validado": false,
+      "validado_por": "",
+      "observaciones": ""
+    },
+    {
+      "id": "Q17",
+      "pregunta": "¿Qué procedimiento se siguió para el grout del sistema de bombeo P105AB en Puerto Bahía?",
+      "categoria": "Procedimiento",
+      "documentos_relevantes": [
+        "PAC-EG-082 (Rev.0) PROCEDIM GROUT EPOXICO SIST PUMP",
+        "EG25-219S"
+      ],
+      "validado": false,
+      "validado_por": "",
+      "observaciones": ""
+    },
+    {
+      "id": "Q18",
+      "pregunta": "¿Cómo se aplica grout epóxico ChockFast Red en una bomba vertical?",
+      "categoria": "Procedimiento",
+      "documentos_relevantes": [
+        "BOMBA VERTICAL",
+        "PAG-EG-002"
+      ],
+      "validado": false,
+      "validado_por": "",
+      "observaciones": ""
+    },
+    {
+      "id": "Q19",
+      "pregunta": "¿Qué adecuaciones civiles requiere el compresor de la planta Chimita?",
+      "categoria": "Procedimiento",
+      "documentos_relevantes": [
+        "ADECUACIONES CIVILES"
+      ],
+      "validado": false,
+      "validado_por": "",
+      "observaciones": ""
+    },
+    {
+      "id": "Q20",
+      "pregunta": "¿Qué trabajos de anclaje se hicieron para ArcelorMittal en Puerto Antioquia?",
+      "categoria": "Informe",
+      "documentos_relevantes": [
+        "EG23-140S",
+        "EG23-141S",
+        "EG23-152S"
+      ],
+      "validado": false,
+      "validado_por": "",
+      "observaciones": ""
+    },
+    {
+      "id": "Q21",
+      "pregunta": "¿Cómo se instaló el compresor Atlas en Puerto Antioquia?",
+      "categoria": "Informe",
+      "documentos_relevantes": [
+        "EG23-142S"
+      ],
+      "validado": false,
+      "validado_por": "",
+      "observaciones": ""
+    },
+    {
+      "id": "Q22",
+      "pregunta": "¿Qué se encontró en la visita técnica al sistema de bombeo de Veolia en Barranquilla?",
+      "categoria": "Informe",
+      "documentos_relevantes": [
+        "EG23-133S"
+      ],
+      "validado": false,
+      "validado_por": "",
+      "observaciones": ""
+    },
+    {
+      "id": "Q23",
+      "pregunta": "¿Cómo se realizó el grouting del sistema BA-709 en Cenit Coveñas?",
+      "categoria": "Informe",
+      "documentos_relevantes": [
+        "EG24-174C"
+      ],
+      "validado": false,
+      "validado_por": "",
+      "observaciones": ""
+    },
+    {
+      "id": "Q24",
+      "pregunta": "¿Qué resultados dejó la alineación de los sistemas BBC-2410 y BBC-2420 en Galán?",
+      "categoria": "Informe",
+      "documentos_relevantes": [
+        "EG24-184S"
+      ],
+      "validado": false,
+      "validado_por": "",
+      "observaciones": ""
+    },
+    {
+      "id": "Q25",
+      "pregunta": "¿Cómo se aplicó el grout en el skid de la unidad BPT-1450 en Coveñas?",
+      "categoria": "Informe",
+      "documentos_relevantes": [
+        "EG24-198S"
+      ],
+      "validado": false,
+      "validado_por": "",
+      "observaciones": ""
+    },
+    {
+      "id": "Q26",
+      "pregunta": "¿Cómo se niveló el skid de la unidad BPC2430 en Galán?",
+      "categoria": "Informe",
+      "documentos_relevantes": [
+        "EG24-199C"
+      ],
+      "validado": false,
+      "validado_por": "",
+      "observaciones": ""
+    },
+    {
+      "id": "Q27",
+      "pregunta": "¿Qué mantenimiento se le hizo al sistema de aire comprimido de la estación La Fortuna?",
+      "categoria": "Informe",
+      "documentos_relevantes": [
+        "EG25-207S"
+      ],
+      "validado": false,
+      "validado_por": "",
+      "observaciones": ""
+    },
+    {
+      "id": "Q28",
+      "pregunta": "¿Cómo se hizo el grout del motor Waukesha 5352?",
+      "categoria": "Informe",
+      "documentos_relevantes": [
+        "EG25-217C"
+      ],
+      "validado": false,
+      "validado_por": "",
+      "observaciones": ""
+    },
+    {
+      "id": "Q29",
+      "pregunta": "¿Qué se hizo en la asistencia técnica de aplicación de grout en el compresor del CPF Cupiagua?",
+      "categoria": "Informe",
+      "documentos_relevantes": [
+        "CPF Cupiagua"
+      ],
+      "validado": false,
+      "validado_por": "",
+      "observaciones": ""
+    },
+    {
+      "id": "Q30",
+      "pregunta": "¿Qué se observó en la visita a las estaciones Dagua y Buenaventura de Cenit?",
+      "categoria": "Informe",
+      "documentos_relevantes": [
+        "Dagua y Buenaventura"
+      ],
+      "validado": false,
+      "validado_por": "",
+      "observaciones": ""
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "fecha": "2026-11-29T20:21:36",
+  "k": 4,
+  "fragmentos_indexados": 4048,
+  "items_validados": 0,
+  "general": {
+    "preguntas": 30,
+    "hit_rate": 0.6,
+    "precision_media": 0.275,
+    "recall_medio": 0.5056,
+    "f1_medio": 0.334,
+    "mrr": 0.4139,
+    "tiempo_medio_s": 0.039
+  },
+  "por_categoria": {
+    "Buena práctica": {
+      "preguntas": 2,
+      "hit_rate": 0.5,
+      "precision_media": 0.25,
+      "recall_medio": 0.5,
+      "f1_medio": 0.3333,
+      "mrr": 0.5,
+      "tiempo_medio_s": 0.039
+    },
+    "Criterio de diseño": {
+      "preguntas": 1,
+      "hit_rate": 1,
+      "precision_media": 0.25,
+      "recall_medio": 1.0,
+      "f1_medio": 0.4,
+      "mrr": 0.5,
+      "tiempo_medio_s": 0.037
+    },
+    "Informe": {
+      "preguntas": 11,
+      "hit_rate": 0.7273,
+      "precision_media": 0.3864,
+      "recall_medio": 0.7273,
+      "f1_medio": 0.4658,
+      "mrr": 0.5,
+      "tiempo_medio_s": 0.037
+    },
+    "Norma": {
+      "preguntas": 3,
+      "hit_rate": 0.3333,
+      "precision_media": 0.25,
+      "recall_medio": 0.3333,
+      "f1_medio": 0.2857,
+      "mrr": 0.3333,
+      "tiempo_medio_s": 0.043
+    },
+    "Procedimiento": {
+      "preguntas": 13,
+      "hit_rate": 0.5385,
+      "precision_media": 0.1923,
+      "recall_medio": 0.3205,
+      "f1_medio": 0.2286,
+      "mrr": 0.3397,
+      "tiempo_medio_s": 0.041
+    }
+  }
+}
